@@ -1,0 +1,22 @@
+{
+  "id": "./",
+  "name": "فاتورتك AI — مدقق فواتير الموردين",
+  "short_name": "فاتورتك AI",
+  "description": "مدقق وقارئ فواتير موردين احترافي مع حساب صافي تكلفة الوحدة بدقة 3 أرقام عشرية، التنبيهات السعرية اللحظية، والعمل بدون إنترنت.",
+  "lang": "ar",
+  "dir": "rtl",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "background_color": "#0F0F0F",
+  "theme_color": "#0F0F0F",
+  "icons": [
+    {
+      "src": "./icon.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
